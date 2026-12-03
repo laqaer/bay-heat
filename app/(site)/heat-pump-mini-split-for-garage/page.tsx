@@ -21,6 +21,7 @@ import { route } from "@/lib/commerce/route";
 import { verdictFor } from "@/lib/safety/verdict";
 import type { Situation } from "@/lib/safety/types";
 import { SAFETY_SCOPE, SAVINGS_VARY } from "@/lib/site";
+import { FAQS, FaqBlock } from "./faq";
 
 const entry = findPage("/heat-pump-mini-split-for-garage")!;
 
@@ -257,6 +258,8 @@ export default function Page() {
         sealed enough for a mini-split to actually cover the coldest night, or whether{" "}
         <a href="/how-to-insulate-a-garage">fixing the envelope first</a> gets you there for a lot less money.
       </p>
+
+      <FaqBlock items={FAQS} heading="Questions about a mini-split for a garage" />
     </ReportPage>
   );
 }
