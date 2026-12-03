@@ -15,6 +15,7 @@ import { route } from "@/lib/commerce/route";
 import { findProduct } from "@/lib/commerce/products";
 import { fitsCordAndPlug } from "@/lib/planner/electrical";
 import { SAFETY_SCOPE } from "@/lib/site";
+import { FAQS, FaqBlock } from "./faq";
 
 const entry = findPage("/portable-garage-heater")!;
 
@@ -172,6 +173,8 @@ export default function Page() {
         </p>
         <p className="mt-2">{SAFETY_SCOPE}</p>
       </SafetyCallout>
+
+      <FaqBlock items={FAQS} heading="Questions about a portable electric garage heater" />
     </ReportPage>
   );
 }
