@@ -9,6 +9,7 @@ This is the stable index for this owner-controlled repository. Existing source d
 | DESIGN.md | [DESIGN.md](../DESIGN.md) |
 | Existing documentation | [Browse docs](./) |
 | Operations record | [docs/operations/README.md](operations/README.md), [LEDGER.md](operations/LEDGER.md) |
+| FAQ on three buyer pages | [docs/faq-jsonld.md](faq-jsonld.md). Implemented in [#53](https://github.com/laqaer/bay-heat/pull/53), not merged and not deployed. |
 | Checks and E2E | [README "Checks"](../README.md#checks), [AGENTS.md "E2E and checks"](../AGENTS.md#e2e-and-checks), [ci.yml](../.github/workflows/ci.yml) |
 | Open work | [Issues](https://github.com/laqaer/bay-heat/issues), [pull requests](https://github.com/laqaer/bay-heat/pulls) |
 | Change and release evidence | [Commits](https://github.com/laqaer/bay-heat/commits), [Actions](https://github.com/laqaer/bay-heat/actions), [releases](https://github.com/laqaer/bay-heat/releases) |
