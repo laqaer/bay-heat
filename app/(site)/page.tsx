@@ -20,7 +20,7 @@ import { HeatLossBars } from "@/components/figures/HeatLossBars";
 import { UsTileMap } from "@/components/figures/UsTileMap";
 import { Figure } from "@/components/figures/Figure";
 import { SAVINGS_VARY, SAFETY_SCOPE } from "@/lib/site";
-import { btuh, usd, commas } from "@/lib/format";
+import { usd, commas } from "@/lib/format";
 
 const entry = findPage("/")!;
 
@@ -59,13 +59,13 @@ export default function HomePage() {
           <div className="order-1 lg:col-span-6 lg:col-start-1 lg:row-start-1">
             <p className="font-mono text-xs uppercase tracking-[0.16em] text-(--color-fg-2)">Lab report BH-001 · the 4× problem</p>
             <h1 className="wdth-118 mt-4 max-w-xl text-4xl font-extrabold leading-[0.98] tracking-tight sm:text-6xl">
-              One garage. Seven answers.{" "}
-              <span className="text-(--color-fg-2)">
-                {btuh(HERO_QSIZE_RANGE[0])}–{btuh(HERO_QSIZE_RANGE[1])} BTU/h.
-              </span>
+              {entry.h1}
             </h1>
             <p className="mt-5 max-w-md text-lg leading-8 text-(--color-fg-2)">
-              Rules of thumb can&rsquo;t see your garage. Our open model can.
+              Enter your ZIP, dimensions and insulation to estimate BTU/h, kilowatts and hourly cost.{" "}
+              <Link className="underline underline-offset-4" href="/garage-heater-size">
+                See sizing examples first
+              </Link>
             </p>
           </div>
           <div className="order-2 lg:col-span-6 lg:col-start-7 lg:row-start-1 lg:row-span-2">
