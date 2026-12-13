@@ -421,3 +421,13 @@ button:hover:not(:active) {
     display: none;
   }
 }
+
+/* The decorative radiator belongs only to the home page's power questions. */
+[data-surface="camera"] > section > .reveal:has(> a[href="/can-i-run-it"])::before {
+  content: "";
+  float: right;
+  width: clamp(5rem, 16vw, 8rem);
+  aspect-ratio: 360 / 254;
+  margin-left: 1.25rem;
+  background: url("/radiator.webp") center / contain no-repeat;
+}

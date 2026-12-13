@@ -193,3 +193,7 @@ Sticky paper header, 2px ember rule, nav labels as written, with 0.04em tracking
 - **Don't** animate the height of a product pick or a table.
 - **Don't** invent a statistic, a testimonial, or a lab result in a drawing caption.
 - **Don't** restyle the alarm color into a brand accent.
+
+## Homepage artwork · Radiator
+
+A small radiator introduces the power questions without changing the heat model or the calculator. The decorative file `public/radiator.webp` is rendered offline in C++ and served as a transparent WebP.
