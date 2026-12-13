@@ -84,3 +84,14 @@ Watchdog state, same day:
 - The 28-day read of experiment 001 waits on Search Console.
 
 Owner-only gaps are listed in the pull request that introduced this record.
+
+### Homepage sizing handoff (draft, #48)
+
+The candidate accepts a three-digit prefix or a five-digit ZIP and passes only the
+first three digits to the planner, for both Enter and the sizing link. Check that
+a ZIP starting with zero survives, and that the link without a ZIP still opens
+the calculator. No sizing model or product ranking change. Verify the page title,
+prefix and prefilled planner on Vercel only after the recorded reviews and build
+pass. This does not change the outcome of EXPERIMENT-001 or the DNS decision.
+
+[Candidate revision](https://github.com/laqaer/bay-heat/commit/db3e0387c77a39bc4738a8fed43b5de3e71dfc45) for [#48](https://github.com/laqaer/bay-heat/issues/48). Typecheck, lint and 165 tests passed. Local browser: 98101 via the hero link prefills Seattle (981); 02115 via Enter prefills Boston (021). Recorded review is absent, so this is not deployed.
