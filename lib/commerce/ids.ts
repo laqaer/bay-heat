@@ -1,5 +1,5 @@
 // Frozen list of every product id the site can reference. Each lane's products file
-// (lib/commerce/products/{core,seal,electric,fuel,safety}.ts) must draw its Product.id values from here, and
+// (lib/commerce/products/{core,seal,electric,fuel,safety,measuring}.ts) must draw its Product.id values from here, and
 // commerce.test.ts asserts every catalog.ts HeaterClass.productIds and every ProductKind reference resolves to
 // one of these. Adding an id needs an integrator-approved PR (it is frozen, per BLUEPRINT.md §9.1).
 
@@ -16,6 +16,10 @@ export const PRODUCT_IDS = [
   "e-240-10k-generic",
   "e-ir-240-generic",
   "e-port-1500-generic",
+  // measuring tools
+  "stanley-33-716",
+  "stanley-33-725",
+  "bosch-glm100-23",
   // seal / insulate
   "seal-bottom-t-8ft",
   "seal-bottom-t-16ft",

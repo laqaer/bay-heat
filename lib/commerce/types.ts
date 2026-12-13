@@ -16,6 +16,7 @@ export type PartnerId =
 export type Surface = "site" | "planner" | "cart" | "mail" | "safety";
 export type ProductKind =
   | HeaterClassId
+  | "measuring_tool"
   | "seal_bottom"
   | "seal_retainer"
   | "seal_perimeter"

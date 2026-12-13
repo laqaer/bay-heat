@@ -21,7 +21,7 @@ export function HeroZipField() {
   }
 
   return (
-    <div className="mt-6">
+    <div data-zip-entry className="mt-6">
       <div className="flex max-w-md gap-2">
         <input
           inputMode="numeric"

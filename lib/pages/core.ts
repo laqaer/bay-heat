@@ -19,7 +19,7 @@ export const PAGES: PageEntry[] = [
   {
     href: "/garage-heater-calculator",
     id: "G-002",
-    title: "Garage heater calculator: the BTU/h, breaker and cost per hour for your garage",
+    title: "Garage heater calculator: BTU, kW and running cost",
     h1: "Garage heater calculator",
     description:
       "A ZIP code and five taps give you the heat load, the heater that fits, the breaker it needs, the cost per hour and the warm-up time — with every formula shown.",
@@ -37,7 +37,7 @@ export const PAGES: PageEntry[] = [
   {
     href: "/shop-heater",
     id: "G-028",
-    title: "Shop heater: 240V electric or vented gas for a closed shop, and no torpedo heaters",
+    title: "Shop heaters: electric vs. vented gas",
     h1: "Shop heaters",
     description:
       "Compare 240V electric, vented gas and diesel shop heaters by circuit, vent and CO rule, and see why a torpedo heater doesn't belong in a closed shop.",
