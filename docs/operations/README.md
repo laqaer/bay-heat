@@ -95,3 +95,16 @@ prefix and prefilled planner on Vercel only after the recorded reviews and build
 pass. This does not change the outcome of EXPERIMENT-001 or the DNS decision.
 
 [Candidate revision](https://github.com/laqaer/bay-heat/commit/db3e0387c77a39bc4738a8fed43b5de3e71dfc45) for [#48](https://github.com/laqaer/bay-heat/issues/48). Typecheck, lint and 165 tests passed. Local browser: 98101 via the hero link prefills Seattle (981); 02115 via Enter prefills Boston (021). Recorded review is absent, so this is not deployed.
+
+### Measurement path, 2026-12-12
+
+[Draft #54](https://github.com/laqaer/bay-heat/pull/54) · [candidate source](https://github.com/laqaer/bay-heat/commit/e0395167110bbc637886eb56f6c986b1c61e7048).
+The phone layout puts ZIP entry before the diagram. A new measurement section
+uses three manufacturer-linked model searches. The tape and laser entries are
+proposed catalog additions, not verified ASINs or heater recommendations.
+The five most relevant sizing and comparison titles are shorter.
+
+Checked the local development home at 390 and 1366 px, ZIP 98101 → zip=981,
+three sponsored links, disclosure order and zero price violations in three buy
+groups. TypeScript, lint and 166 tests pass. Production type generation requires
+recorded editorial, electrical and gas approvals. No review or deploy claimed.
