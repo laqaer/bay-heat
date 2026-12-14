@@ -197,3 +197,5 @@ Sticky paper header, 2px ember rule, nav labels as written, with 0.04em tracking
 ## Homepage artwork · Radiator
 
 A small radiator introduces the power questions without changing the heat model or the calculator. The decorative file `public/radiator.webp` is rendered offline in C++ and served as a transparent WebP.
+
+The opening garage illustration carries a short decorative convection study. The original section, scenario labels and model outputs stay above it. Airflow paths are illustrative and do not represent calculated velocities. Reduced motion retains the original section drawing.

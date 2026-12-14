@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" fill="none">
+  <defs>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2=".25">
+      <stop stop-color="#ff6f22"/><stop offset=".55" stop-color="#ffcc67"/><stop offset="1" stop-color="#69bbff"/>
+    </linearGradient>
+    <radialGradient id="plume"><stop stop-color="#ff6c09" stop-opacity=".55"/><stop offset="1" stop-color="#ff6c09" stop-opacity="0"/></radialGradient>
+    <clipPath id="inside"><path d="M11 99V41L100 11 189 41V99Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#inside)">
+    <ellipse cx="70" cy="64" rx="86" ry="62" fill="url(#plume)"/>
+    <path d="M14 45 C14 34 83 14 100 14 S186 33 186 45 Q186 96 143 96 H59 Q14 96 14 45Z" stroke="url(#flow)" opacity=".22" stroke-width=".48"/>
+    <path d="M14 45 C14 34 83 14 100 14 S186 33 186 45 Q186 96 143 96 H59 Q14 96 14 45Z" stroke="url(#flow)" pathLength="100" stroke-dasharray="6 19" stroke-linecap="round" stroke-width=".98"><animate attributeName="stroke-dashoffset" from="0" to="-100" dur="2.40s" repeatCount="2" fill="freeze"/></path>
+    <path d="M17 46 C17 35 83 16 100 16 S183 34 183 46 Q183 94 143 94 H59 Q17 94 17 46Z" stroke="url(#flow)" opacity=".22" stroke-width=".48"/>
+    <path d="M17 46 C17 35 83 16 100 16 S183 34 183 46 Q183 94 143 94 H59 Q17 94 17 46Z" stroke="url(#flow)" pathLength="100" stroke-dasharray="6 19" stroke-linecap="round" stroke-width=".98"><animate attributeName="stroke-dashoffset" from="2" to="-98" dur="2.36s" repeatCount="2" fill="freeze"/></path>
+    <path d="M20 47 C20 36 83 18 100 18 S180 35 180 47 Q180 92 143 92 H59 Q20 92 20 47Z" stroke="url(#flow)" opacity=".22" stroke-width=".48"/>
+    <path d="M20 47 C20 36 83 18 100 18 S180 35 180 47 Q180 92 143 92 H59 Q20 92 20 47Z" stroke="url(#flow)" pathLength="100" stroke-dasharray="6 19" stroke-linecap="round" stroke-width=".98"><animate attributeName="stroke-dashoffset" from="4" to="-96" dur="2.32s" repeatCount="2" fill="freeze"/></path>
+    <path d="M23 48 C23 37 83 20 100 20 S177 36 177 48 Q177 90 143 90 H59 Q23 90 23 48Z" stroke="url(#flow)" opacity=".22" stroke-width=".48"/>
+    <path d="M23 48 C23 37 83 20 100 20 S177 36 177 48 Q177 90 143 90 H59 Q23 90 23 48Z" stroke="url(#flow)" pathLength="100" stroke-dasharray="6 19" stroke-linecap="round" stroke-width=".98"><animate attributeName="stroke-dashoffset" from="6" to="-94" dur="2.28s" repeatCount="2" fill="freeze"/></path>
+    <path d="M26 49 C26 38 83 22 100 22 S174 37 174 49 Q174 88 143 88 H59 Q26 88 26 49Z" stroke="url(#flow)" opacity=".22" stroke-width=".48"/>
+    <path d="M26 49 C26 38 83 22 100 22 S174 37 174 49 Q174 88 143 88 H59 Q26 88 26 49Z" stroke="url(#flow)" pathLength="100" stroke-dasharray="6 19" stroke-linecap="round" stroke-width=".98"><animate attributeName="stroke-dashoffset" from="8" to="-92" dur="2.24s" repeatCount="2" fill="freeze"/></path>
+    <path d="M29 50 C29 39 83 24 100 24 S171 38 171 50 Q171 86 143 86 H59 Q29 86 29 50Z" stroke="url(#flow)" opacity=".22" stroke-width=".48"/>
+    <path d="M29 50 C29 39 83 24 100 24 S171 38 171 50 Q171 86 143 86 H59 Q29 86 29 50Z" stroke="url(#flow)" pathLength="100" stroke-dasharray="6 19" stroke-linecap="round" stroke-width=".98"><animate attributeName="stroke-dashoffset" from="10" to="-90" dur="2.20s" repeatCount="2" fill="freeze"/></path>
+    <path d="M32 51 C32 40 83 26 100 26 S168 39 168 51 Q168 84 143 84 H59 Q32 84 32 51Z" stroke="url(#flow)" opacity=".22" stroke-width=".48"/>
+    <path d="M32 51 C32 40 83 26 100 26 S168 39 168 51 Q168 84 143 84 H59 Q32 84 32 51Z" stroke="url(#flow)" pathLength="100" stroke-dasharray="6 19" stroke-linecap="round" stroke-width=".98"><animate attributeName="stroke-dashoffset" from="12" to="-88" dur="2.16s" repeatCount="2" fill="freeze"/></path>
+    <path d="M35 52 C35 41 83 28 100 28 S165 40 165 52 Q165 82 143 82 H59 Q35 82 35 52Z" stroke="url(#flow)" opacity=".22" stroke-width=".48"/>
+    <path d="M35 52 C35 41 83 28 100 28 S165 40 165 52 Q165 82 143 82 H59 Q35 82 35 52Z" stroke="url(#flow)" pathLength="100" stroke-dasharray="6 19" stroke-linecap="round" stroke-width=".98"><animate attributeName="stroke-dashoffset" from="14" to="-86" dur="2.12s" repeatCount="2" fill="freeze"/></path>
+    <path d="M38 53 C38 42 83 30 100 30 S162 41 162 53 Q162 80 143 80 H59 Q38 80 38 53Z" stroke="url(#flow)" opacity=".22" stroke-width=".48"/>
+    <path d="M38 53 C38 42 83 30 100 30 S162 41 162 53 Q162 80 143 80 H59 Q38 80 38 53Z" stroke="url(#flow)" pathLength="100" stroke-dasharray="6 19" stroke-linecap="round" stroke-width=".98"><animate attributeName="stroke-dashoffset" from="16" to="-84" dur="2.08s" repeatCount="2" fill="freeze"/></path>
+    <path d="M41 54 C41 43 83 32 100 32 S159 42 159 54 Q159 78 143 78 H59 Q41 78 41 54Z" stroke="url(#flow)" opacity=".22" stroke-width=".48"/>
+    <path d="M41 54 C41 43 83 32 100 32 S159 42 159 54 Q159 78 143 78 H59 Q41 78 41 54Z" stroke="url(#flow)" pathLength="100" stroke-dasharray="6 19" stroke-linecap="round" stroke-width=".98"><animate attributeName="stroke-dashoffset" from="18" to="-82" dur="2.04s" repeatCount="2" fill="freeze"/></path>
+    <path d="M44 55 C44 44 83 34 100 34 S156 43 156 55 Q156 76 143 76 H59 Q44 76 44 55Z" stroke="url(#flow)" opacity=".22" stroke-width=".48"/>
+    <path d="M44 55 C44 44 83 34 100 34 S156 43 156 55 Q156 76 143 76 H59 Q44 76 44 55Z" stroke="url(#flow)" pathLength="100" stroke-dasharray="6 19" stroke-linecap="round" stroke-width=".98"><animate attributeName="stroke-dashoffset" from="20" to="-80" dur="2.00s" repeatCount="2" fill="freeze"/></path>
+    <path d="M47 56 C47 45 83 36 100 36 S153 44 153 56 Q153 74 143 74 H59 Q47 74 47 56Z" stroke="url(#flow)" opacity=".22" stroke-width=".48"/>
+    <path d="M47 56 C47 45 83 36 100 36 S153 44 153 56 Q153 74 143 74 H59 Q47 74 47 56Z" stroke="url(#flow)" pathLength="100" stroke-dasharray="6 19" stroke-linecap="round" stroke-width=".98"><animate attributeName="stroke-dashoffset" from="22" to="-78" dur="1.96s" repeatCount="2" fill="freeze"/></path>
+    <path d="M50 57 C50 46 83 38 100 38 S150 45 150 57 Q150 72 143 72 H59 Q50 72 50 57Z" stroke="url(#flow)" opacity=".22" stroke-width=".48"/>
+    <path d="M50 57 C50 46 83 38 100 38 S150 45 150 57 Q150 72 143 72 H59 Q50 72 50 57Z" stroke="url(#flow)" pathLength="100" stroke-dasharray="6 19" stroke-linecap="round" stroke-width=".98"><animate attributeName="stroke-dashoffset" from="24" to="-76" dur="1.92s" repeatCount="2" fill="freeze"/></path>
+    <path d="M53 58 C53 47 83 40 100 40 S147 46 147 58 Q147 70 143 70 H59 Q53 70 53 58Z" stroke="url(#flow)" opacity=".22" stroke-width=".48"/>
+    <path d="M53 58 C53 47 83 40 100 40 S147 46 147 58 Q147 70 143 70 H59 Q53 70 53 58Z" stroke="url(#flow)" pathLength="100" stroke-dasharray="6 19" stroke-linecap="round" stroke-width=".98"><animate attributeName="stroke-dashoffset" from="26" to="-74" dur="1.88s" repeatCount="2" fill="freeze"/></path>
+    <path d="M56 59 C56 48 83 42 100 42 S144 47 144 59 Q144 68 143 68 H59 Q56 68 56 59Z" stroke="url(#flow)" opacity=".22" stroke-width=".48"/>
+    <path d="M56 59 C56 48 83 42 100 42 S144 47 144 59 Q144 68 143 68 H59 Q56 68 56 59Z" stroke="url(#flow)" pathLength="100" stroke-dasharray="6 19" stroke-linecap="round" stroke-width=".98"><animate attributeName="stroke-dashoffset" from="28" to="-72" dur="1.84s" repeatCount="2" fill="freeze"/></path>
+  </g>
+</svg>

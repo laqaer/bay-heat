@@ -431,3 +431,18 @@ button:hover:not(:active) {
   margin-left: 1.25rem;
   background: url("/radiator.webp") center / contain no-repeat;
 }
+
+/* A decorative cutaway behind the existing 200 × 120 line drawing. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  [data-surface="camera"] .heat-shimmer:has(~ svg[viewBox="0 0 200 120"]) {
+    display: block;
+    inset: 2rem;
+    background: url("/thermal-flow.svg") center / contain no-repeat;
+    animation: thermal-study 4.85s ease both;
+  }
+  @keyframes thermal-study {
+    0% { opacity: .2; }
+    16%, 75% { opacity: 1; }
+    100% { opacity: .52; }
+  }
+}
