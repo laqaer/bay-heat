@@ -23,6 +23,7 @@ import { route } from "@/lib/commerce/route";
 import { heaterClass } from "@/lib/planner/catalog";
 import { SAFETY_SCOPE } from "@/lib/site";
 import type { PriceSet } from "@/lib/planner/types";
+import { FAQS, FaqBlock } from "./faq";
 
 const entry = findPage("/electric-vs-propane-garage-heater")!;
 
@@ -208,6 +209,8 @@ export default function Page() {
         eyebrow="Safety add-on"
         headline="Put a UL 2034 CO alarm in the house, by the garage door and outside each sleeping area."
       />
+
+      <FaqBlock items={FAQS} heading="Questions about an electric vs propane garage heater" />
     </ReportPage>
   );
 }
