@@ -11,7 +11,7 @@ import { useGarage } from "@/lib/garage-store";
 // 57 px, which is exactly where a first-screen plate's button sits on several pages, and a covered buy button is
 // the click this whole page exists to earn. Plates can appear after load (the planner's report renders client-side),
 // so the plate list is rescanned when the DOM changes.
-function usePlateInView(): boolean {
+function usePrimaryActionInView(): boolean {
   const [inView, setInView] = useState(false);
   useEffect(() => {
     const visible = new Set<Element>();
@@ -24,7 +24,7 @@ function usePlateInView(): boolean {
       setInView(visible.size > 0);
     });
     const scan = () => {
-      for (const el of document.querySelectorAll("[data-buy-group]")) {
+      for (const el of document.querySelectorAll("[data-buy-group], [data-zip-entry]")) {
         if (!seen.has(el)) {
           seen.add(el);
           io.observe(el);
@@ -49,7 +49,7 @@ function usePlateInView(): boolean {
 
 export function StickyCta() {
   const garage = useGarage();
-  const hidden = usePlateInView();
+  const hidden = usePrimaryActionInView();
   return (
     <div
       className={`fixed inset-x-0 bottom-0 z-30 border-t border-(--color-line) bg-(--color-ember) transition-transform duration-200 lg:hidden ${hidden ? "translate-y-full" : ""}`}

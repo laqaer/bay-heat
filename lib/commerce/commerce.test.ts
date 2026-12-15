@@ -142,3 +142,17 @@ test("every product safety line's source resolves, unless it is a generic class"
     assert.match(source.url, /^https:\/\//, `${p.id}: ${id} has no URL`);
   }
 });
+
+test("measuring tools use tagged model searches and never enter the heater catalog as ASINs", async () => {
+  const { MEASURES } = await import("./products/measuring.ts");
+  assert.equal(MEASURES.length, 3);
+  for (const tool of MEASURES) {
+    const product = ALL_PRODUCTS.find(p => p.id === tool.id)!;
+    assert.equal(product.kind, "measuring_tool");
+    assert.equal(product.asin, undefined);
+    const url = new URL(route(product, "site", "/").find(link => link.partner === "amazon")!.href);
+    assert.equal(url.pathname, "/s");
+    assert.ok(url.searchParams.get("k")?.includes(tool.model));
+    assert.ok(url.searchParams.get("tag"));
+  }
+});

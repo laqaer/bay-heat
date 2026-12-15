@@ -4,7 +4,7 @@ export const PAGES: PageEntry[] = [
   {
     href: "/best-garage-heater",
     id: "G-030",
-    title: "Best garage heater: size the garage first, then match the heater to your circuit or fuel",
+    title: "Best garage heater for your space and power supply",
     h1: "Best garage heater, picked by fit to your garage",
     description:
       "Garage heater picks by situation, chosen from manufacturer specs and our load model: plug-in, hardwired ceiling, infrared, vented gas and mini-split.",
@@ -42,7 +42,7 @@ export const PAGES: PageEntry[] = [
   {
     href: "/240v-garage-heater",
     id: "G-016",
-    title: "240V garage heaters: 5 kW needs a 30A breaker and 10 AWG, and 4 kW won't fit a 20A circuit",
+    title: "240V garage heaters: sizes and circuit requirements",
     h1: "240V garage heaters",
     description: "What a 240V garage heater actually needs: breaker size, wire gauge, GFCI, and why 4 kW doesn't fit a 20A circuit.",
     kind: "money",

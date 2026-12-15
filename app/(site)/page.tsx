@@ -20,7 +20,12 @@ import { HeatLossBars } from "@/components/figures/HeatLossBars";
 import { UsTileMap } from "@/components/figures/UsTileMap";
 import { Figure } from "@/components/figures/Figure";
 import { SAVINGS_VARY, SAFETY_SCOPE } from "@/lib/site";
-import { btuh, usd, commas } from "@/lib/format";
+import { Disclosure } from "@/components/commerce/Disclosure";
+import { BuyTextLink } from "@/components/ui/ButtonLink";
+import { findProduct } from "@/lib/commerce/products";
+import { MEASURES } from "@/lib/commerce/products/measuring";
+import { route } from "@/lib/commerce/route";
+import { usd, commas } from "@/lib/format";
 
 const entry = findPage("/")!;
 
@@ -54,25 +59,30 @@ export default function HomePage() {
   return (
     <div data-surface="camera" className="bg-(--color-bg) text-(--color-fg)">
       {/* Hero */}
-      <section className="mx-auto max-w-[1392px] px-4 pb-16 pt-14 sm:px-6 sm:pb-24 sm:pt-20">
+      <section className="mx-auto max-w-[1392px] px-4 pb-12 pt-8 sm:px-6 sm:pb-16 sm:pt-12">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-8">
           <div className="order-1 lg:col-span-6 lg:col-start-1 lg:row-start-1">
-            <p className="font-mono text-xs uppercase tracking-[0.16em] text-(--color-fg-2)">Lab report BH-001 · the 4× problem</p>
+            <p className="font-mono text-xs uppercase tracking-[0.16em] text-(--color-fg-2)">BayHeat · Garage sizing lab</p>
             <h1 className="wdth-118 mt-4 max-w-xl text-4xl font-extrabold leading-[0.98] tracking-tight sm:text-6xl">
-              One garage. Seven answers.{" "}
-              <span className="text-(--color-fg-2)">
-                {btuh(HERO_QSIZE_RANGE[0])}–{btuh(HERO_QSIZE_RANGE[1])} BTU/h.
-              </span>
+              {entry.h1}
             </h1>
             <p className="mt-5 max-w-md text-lg leading-8 text-(--color-fg-2)">
-              Rules of thumb can&rsquo;t see your garage. Our open model can.
+              Enter your ZIP, dimensions and insulation to estimate BTU/h, kilowatts and hourly cost.{" "}
+              <Link className="underline underline-offset-4" href="/garage-heater-size">
+                See sizing examples first
+              </Link>
             </p>
           </div>
-          <div className="order-2 lg:col-span-6 lg:col-start-7 lg:row-start-1 lg:row-span-2">
+          <div className="order-3 lg:col-span-6 lg:col-start-7 lg:row-start-1 lg:row-span-2">
             <HeroFrame states={HERO_STATES} station={station} />
           </div>
-          <div className="order-3 lg:col-span-6 lg:col-start-1 lg:row-start-2">
+          <div className="order-2 lg:col-span-6 lg:col-start-1 lg:row-start-2">
             <HeroZipField />
+            <nav aria-label="Garage planning" className="mt-5 flex flex-wrap gap-x-6 gap-y-3 font-medium underline underline-offset-4">
+              <a href="#measure">Measure the garage ↓</a>
+              <Link href="/garage-door-weather-stripping">Check door seals</Link>
+              <Link href="/best-garage-heater">Compare heaters</Link>
+            </nav>
           </div>
         </div>
 
@@ -87,6 +97,38 @@ export default function HomePage() {
           <span>IFGC · gas code</span>
           <span>NFPA · fire code</span>
           <span>UL · safety listing</span>
+        </div>
+      </section>
+
+      <section id="measure" aria-labelledby="measure-title" className="scroll-mt-24 border-t border-(--color-line)">
+        <div className="mx-auto grid max-w-[1392px] gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[2fr_3fr]">
+          <div>
+            <h2 id="measure-title" className="wdth-112 text-3xl font-bold">Measure before you size a heater</h2>
+            <p className="mt-4 max-w-md leading-7 text-(--color-fg-2)">
+              Write down the inside width, length and ceiling height in feet. A 20 × 24 ft garage has 480 square feet of floor whether the ceiling is 8 ft or 12 ft. The air volume changes from 3,840 to 5,760 cubic feet.
+            </p>
+            <Link href="/garage-heater-calculator" className="mt-5 inline-block underline underline-offset-4">Use your dimensions in the calculator →</Link>
+          </div>
+          <div>
+            <h3 className="text-xl font-semibold">Already have a tape? Use it.</h3>
+            <Disclosure />
+            <ul>
+              {MEASURES.map(tool => {
+                const product = findProduct(tool.id)!;
+                const amazon = route(product, "site", entry.href).find(link => link.partner === "amazon")!;
+                return (
+                  <li key={tool.id} data-buy-group={tool.id} className="border-t border-(--color-line) py-4">
+                    <h4 className="font-semibold">{tool.name} · {tool.model}</h4>
+                    <p className="mt-1 text-sm text-(--color-fg-2)">{tool.use}</p>
+                    <div className="mt-2 flex flex-wrap items-center gap-5 text-sm">
+                      <a className="underline underline-offset-4" href={tool.source}>Manufacturer specs ↗</a>
+                      <BuyTextLink href={amazon.href} aria-label={`Search Amazon for ${product.searchQuery}`}>Search Amazon</BuyTextLink>
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
         </div>
       </section>
 

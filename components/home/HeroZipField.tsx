@@ -10,14 +10,18 @@ import { ButtonLink } from "@/components/ui/ButtonLink";
 export function HeroZipField() {
   const [digits, setDigits] = useState("");
   const router = useRouter();
-  const resolution = useMemo(() => (digits.length === 3 ? resolveZip3(digits) : null), [digits]);
+  const prefix = digits.slice(0, 3);
+  const resolution = useMemo(() => (prefix.length === 3 ? resolveZip3(prefix) : null), [prefix]);
+  const destination = prefix.length === 3
+    ? `/garage-heater-calculator?zip=${prefix}` as const
+    : "/garage-heater-calculator";
 
   function go() {
-    router.push(digits.length === 3 ? `/garage-heater-calculator?zip=${digits}` : "/garage-heater-calculator");
+    router.push(destination);
   }
 
   return (
-    <div className="mt-6">
+    <div data-zip-entry className="mt-6">
       <div className="flex max-w-md gap-2">
         <input
           inputMode="numeric"
@@ -30,16 +34,16 @@ export function HeroZipField() {
           aria-label="ZIP code"
           className="h-14 w-32 border border-(--color-fg)/25 bg-(--color-surface) px-3 font-mono text-lg tracking-wider text-(--color-fg) placeholder:text-(--color-fg-2) focus:border-(--color-ember) focus:outline-none"
         />
-        <ButtonLink href={digits.length === 3 ? `/garage-heater-calculator?zip=${digits}` : "/garage-heater-calculator"} className="flex-1">
+        <ButtonLink href={destination} className="flex-1">
           Size my garage — 60 s
         </ButtonLink>
       </div>
-      <p className="mt-2 h-5 font-mono text-xs text-(--color-fg-2)">
-        {digits.length >= 3 && digits.length < 5
+      <p aria-live="polite" className="mt-2 min-h-5 font-mono text-xs text-(--color-fg-2)">
+        {prefix.length === 3
           ? resolution
             ? `${resolution.station.city}, ${resolution.state} · zone ${resolution.station.zone} · design low ${resolution.station.h99}°F`
             : "That ZIP prefix isn't in our table yet — you can pick a state on the next step."
-          : "No sign-up. No email. Just your ZIP."}
+          : "Only the first three ZIP digits go to the calculator."}
       </p>
     </div>
   );
